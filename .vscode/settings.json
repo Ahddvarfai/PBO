@@ -1,0 +1,12 @@
+{
+    "java.project.sourcePaths": [
+        "src/PengelolaanApotek",
+        "pertemuan_08/Quiz/employee",
+        "PengelolaanApotek/src",
+        "proyek_akhir/PengelolaanApotek/src"
+    ],
+    "java.project.outputPath": "bin",
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar"
+    ]
+}
