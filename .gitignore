@@ -1,5 +1,13 @@
+# Java compiled files
 *.class
+
+# Log and temporary files
 *.log
 *.tmp
+
+# Python cache
 __pycache__/
 *.pyc
+
+# IDE
+.vscode/
