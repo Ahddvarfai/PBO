@@ -1,5 +1,6 @@
 # Java compiled files
 *.class
+**/bin/
 
 # Log and temporary files
 *.log
@@ -9,5 +10,5 @@
 __pycache__/
 *.pyc
 
-# IDE
-.vscode/
+# OS files
+.DS_Store

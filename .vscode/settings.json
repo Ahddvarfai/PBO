@@ -1,12 +1,9 @@
 {
     "java.project.sourcePaths": [
-        "src/PengelolaanApotek",
-        "pertemuan_08/Quiz/employee",
-        "PengelolaanApotek/src",
-        "proyek_akhir/PengelolaanApotek/src"
+        "Praktikum",
+        "Project Akhir/ApoTech/src"
     ],
     "java.project.outputPath": "bin",
-    "java.project.referencedLibraries": [
-        "lib/**/*.jar"
-    ]
+    "explorer.decorations.colors": true,
+    "explorer.decorations.badges": true
 }
