@@ -1,0 +1,7 @@
+class CollegeStudent extends Student {
+    String jurusan = "Teknik Informatika";
+
+    public void infoMahasiswa() {
+        System.out.println("Program Studi: " + jurusan);
+    }
+}

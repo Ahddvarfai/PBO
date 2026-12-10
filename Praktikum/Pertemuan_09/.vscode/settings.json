@@ -1,0 +1,8 @@
+{
+    "java.project.sourcePaths": [
+        "quiz/Soal 1",
+        "quiz/Soal 2",
+        "quiz/Soal 3"
+    ],
+    "java.project.outputPath": "bin"
+}

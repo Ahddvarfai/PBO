@@ -1,0 +1,17 @@
+{
+    "java.jdt.ls.vmargs": "-Xms256m -Xmx2048m -XX:+UseG1GC",
+    "code-runner.runInTerminal": true,
+    "code-runner.saveFileBeforeRun": true,
+    "code-runner.executorMap": {
+        "java": "bash \"$workspaceRoot/.vscode/run-java.sh\" \"$fullFileName\""
+    },
+    "java.debug.settings.enableRunDebugCodeLens": false,
+    "java.debug.settings.onBuildFailureProceed": true,
+    "code-runner": {
+        "runInTerminal": true,
+        "saveFileBeforeRun": true,
+        "executorMap": {
+            "java": "bash \"$workspaceRoot/.vscode/run-java.sh\" $fullFileName"
+        }
+    }
+}

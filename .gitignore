@@ -1,0 +1,19 @@
+*.code-workspace
+
+# Compiled Java and build output
+bin/
+**/bin/
+*.class
+
+# Local backups
+.backup-*/
+**/.backup-*/
+.backup-vscode-java/
+.vscode/settings.json.backup
+
+# Local VS Code workspace
+*.code-workspace
+
+# Accidental temporary files
+/--short
+/e
